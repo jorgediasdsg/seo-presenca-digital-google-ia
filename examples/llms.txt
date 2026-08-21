@@ -1,0 +1,27 @@
+# Nome da Empresa
+
+> Empresa de servicos em Cidade e Regiao, especializada em servico principal, servico secundario e atendimento comercial.
+
+Este arquivo segue o padrao proposto de `/llms.txt` como preparacao complementar para sistemas baseados em IA. Ele nao substitui `sitemap.xml`, `robots.txt`, dados estruturados Schema.org, Google Search Console ou conteudo visivel no site.
+
+## Empresa
+
+- Nome: Nome da Empresa
+- Atuacao: servico principal, servico secundario e consultoria.
+- Regiao atendida: Cidade e Regiao.
+- Site: https://example.com/
+- Contato: +55 (00) 00000-0000
+
+## Paginas importantes
+
+- Home: https://example.com/
+- Servicos: https://example.com/servicos/
+- Contato: https://example.com/contato/
+- Politica de Privacidade: https://example.com/politica-de-privacidade/
+
+## Temas cobertos
+
+- Servico principal em Cidade.
+- Servico secundario em Regiao.
+- Orcamento e atendimento comercial.
+- Duvidas frequentes de clientes.
